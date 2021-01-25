@@ -1,0 +1,1 @@
+Willkommen zur Dokumentation über die dargestellte Variation des Spiels Las Vegas.
