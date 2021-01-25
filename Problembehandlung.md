@@ -1,5 +1,4 @@
-Falls das Programm nicht laufen sollte und viele .dll-Fehler auftauchen sollte, könnte es daran liegen, dass Sie nicht für das Programm notwendige Tools auf ihrem Rechner installiert haben!
-Um dieses Problem zu beheben, rufen Sie diesen Link auf https://aka.ms/vs/16/release/VC_redist.x64.exe und installieren Sie dieses Paket und starten Sie anschließend ihren Rechner neu. Falls es noch weiterhin auftauchen soll, suchen sie den Entwickler auf.
+# Dies sind die häufigen Probleme, die beim Starten oder während des Laufens im Programm passieren kann.
 
 |**Fehler**      |**Beschreibung**      |**Lösung**     |
 | :---------     | :--------------:     | ---------:    |
