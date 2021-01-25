@@ -1,1 +1,1 @@
-Willkommen zur Dokumentation des Va
+Willkommen zur Dokumentation über die Konsolen-Variation des Spiels Las Vegas.
