@@ -1,4 +1,7 @@
-# Dies sind die häufigen Probleme, die beim Starten oder während des Laufens im Programm passieren kann.
+# Problembehandlung
+Dies sind die häufigen Probleme, die beim Starten oder während des Laufens im Programm passieren kann.
+
+# Anwendungsvariante
 
 |**Fehler**      |**Beschreibung**      |**Lösung**     |
 | :---------     | :--------------:     | ---------:    |
