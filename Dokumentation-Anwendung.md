@@ -2,7 +2,7 @@
 
 1. Startseite
 Wenn Sie das Spiel starten, werden Sie bemerken, dass 2 Programme nebeneinander laufen werden.
-Keine Sorge! Das linke Fenster ist sozusagen das Motor des eigentlichen Spiels. Ohne dieses Fenster würde das eigentliche Spiel nicht laufen. Probieren Sie, in dem Sie es schließen.  
+Keine Sorge! Das linke Fenster ist sozusagen das Motor des eigentlichen Spiels. Ohne dieses Fenster würde das eigentliche Spiel nicht laufen. Überzeugen Sie sich selbst, in dem Sie es schließen.  
 Das rechte Fenster ist das Spiel selbst, womit Sie spielen und hoffentlich Spaß haben werden. (Siehe Bild 1)
 
 ***
