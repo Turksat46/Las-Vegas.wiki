@@ -1,1 +1,0 @@
-Willkommen zur Dokumentation über die Konsolen-Variation des Spiels Las Vegas.
