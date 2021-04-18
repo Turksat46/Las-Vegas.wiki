@@ -1,5 +1,5 @@
 # Willkommen zum Las-Vegas Wiki!
-Hier werden eventuelle Fragen und Probleme zum Programm geklärt.
+Hier ist die wundervolle Dokumentation des Spielprojektes Las Vegas. Hier findet man alles, sei es die Fehlerbehandlung oder die Anleitung. Weiter unten finden Sie Links zu den Artikeln.
 
 Links:    
 [Anwendungsvariation](https://github.com/Turksat46/Las-Vegas/wiki/Dokumentation-Anwendung)   
