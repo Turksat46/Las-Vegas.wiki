@@ -6,8 +6,10 @@ Dies sind die häufigen Probleme, die beim Starten oder während des Laufens im 
 |**Fehler**      |**Beschreibung**      |**Lösung**     |
 | :---------     | :--------------:     | ---------:    |
 |DLL-Fehler      | Es tauchen beim Start des Programms lauter Dialogfelder auf, worin steht dass .dll-Dateien fehlen (Bsp.: MSVCP140D.dll)|Installieren Sie folgendes: https://aka.ms/vs/16/release/VC_redist.x64.exe und starten Sie ihren Rechner neu. Stellen Sie sich sicher, dass Sie die Anwendung vom Release-Ordner und nicht vom debug-ordner starten!
-|Font-Fehler     | Es taucht keine Schrift auf und in der Konsole taucht ein Fehler auf | Vergewissern Sie sich, dass im selben Ordner eine Datei namens font.ttf befindet!
+|Font-Fehler     | Es taucht keine Schrift auf und in der Konsole taucht ein Fehler auf | Vergewissern Sie sich, dass sich im fonts-Ordner eine Datei namens font.ttf befindet!
 |Button-Fehler   | Der Button wird aktiv, wenn der Mauszeiger nicht auf dem Button liegt!|Dazu gibt es bis jetzt keine Lösung, aber es wird an einer gearbeitet.
+
+Wenn es immernoch einen Fehler gibt, kontaktieren Sie bitte uns!
 
 
 
