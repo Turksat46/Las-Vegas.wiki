@@ -1,7 +1,7 @@
 # Problembehandlung
 Dies sind die häufigen Probleme, die beim Starten oder während des Laufens im Programm passieren kann.
 
-# Anwendungsvariante
+# Hilfetabelle
 
 |**Fehler**      |**Beschreibung**      |**Lösung**     |
 | :---------     | :--------------:     | ---------:    |
