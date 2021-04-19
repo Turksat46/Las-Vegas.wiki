@@ -15,3 +15,5 @@ Wie Sie erkennen und hören werden, ist das der Startbildschirm des Spiels mit d
 ***
 ![Bild 2](https://user-images.githubusercontent.com/50042338/105722050-884b5880-5f25-11eb-8448-34c9ec5ce668.jpg)
 ***
+
+In den Einstellungen kann man (Stand Version 0.3 Alpha) die Musik an und ausschalten. 
