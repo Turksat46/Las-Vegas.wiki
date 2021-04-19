@@ -9,6 +9,7 @@ Dies sind die häufigen Probleme, die beim Starten oder während des Laufens im 
 |Font-Fehler     | Es taucht keine Schrift auf und in der Konsole taucht ein Fehler auf | Vergewissern Sie sich, dass sich im fonts-Ordner eine Datei namens font.ttf befindet!
 |Button-Fehler   | Der Button wird aktiv, wenn der Mauszeiger nicht auf dem Button liegt!|Dazu gibt es bis jetzt keine Lösung, aber es wird an einer gearbeitet.
 |Dateien-Fehler  | Das Programm wird nicht angezeigt und in der Konsole steht, dass eine Datei nicht geöffnet werden kann oder fehlerhaft ist. | Ruhe bewahren, ein und aus atmen und ein Schluck Wasser trinken. Einfach wieder herunterladen. Wenn es nicht geht, den Entwickler kontaktieren.
+|Audio-Fehler    | Es wird kein Sound abgespielt! | Überprüfen Sie ihre Einstellung! Überprüfen Sie, ob im audio-Ordner eine Datei namens titelmusik.mp3 befindet! Falls nicht, laden Sie dieses Spiel bitte wieder herunter!
 
 Wenn es immernoch einen Fehler gibt, kontaktieren Sie bitte uns! [Mail](mailto:turksat46@gmail.com)
 
